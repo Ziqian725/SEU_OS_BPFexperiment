@@ -1,0 +1,4 @@
+通过网盘分享的文件：vmware-ebpf.zip
+链接: https://pan.baidu.com/s/1IB1Cf11s9wAOYzPQ_riDcA 提取码: tqt8
+
+需要自己导入网络链接，该虚拟机ova可直接实现falco监控查看、靶场攻击实验、以及L7流量查看实验。
